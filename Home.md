@@ -26,4 +26,4 @@ This project is a fun, romantic, and highly personalizable web application desig
 3.  Copy the generated link and send it to them!
 
 ---
-*Created with love by [0xIshan](https://github.com/ishandhakalofficial)*
+*Created with love by [Ishandhakalofficial](https://github.com/ishandhakalofficial)*
